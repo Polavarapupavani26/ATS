@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Tracking System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='upload.css') }}">
+</head>
+<body>
+    <div class="upload-container">
+        <div class="upload-box">
+            <div class="icon">⬢</div>
+            <h2>Applicant Tracking System</h2>
+            <form action="{{ url_for('upload') }}" method="POST" enctype="multipart/form-data">
+                <label>Upload Resume (PDF/DOCX)</label>
+                <input type="file" name="resume" accept=".pdf,.docx" required>
+
+                <label>Enter Job Role (like “Data Analyst”)</label>
+                <input type="text" name="job_role" placeholder="Data Analyst" required>
+
+                <label>Paste Job Description</label>
+                <textarea name="job_description" placeholder="We’re looking for a data analyst skilled in Python, SQL, Power BI..." required></textarea>
+
+                <button type="submit">Check Match</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

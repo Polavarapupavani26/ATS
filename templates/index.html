@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApplicantTrack | Home</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Applicant<span>Track</span></div>
+      <ul class="nav-links">
+        <li><a href="#">Features</a></li>
+        <li><a href="#">How It Works</a></li>
+        <li><a href="#">Pricing</a></li>
+      </ul>
+      <a href="{{ url_for('login') }}" class="signin">Sign In</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="tag">✨ Next-gen hiring platform</p>
+      <h1>Hire the best<br><span>talent faster</span></h1>
+      <p class="desc">
+        Streamline your recruitment process with our intelligent applicant tracking system. 
+        Save time, reduce costs, and make better hiring decisions.
+      </p>
+
+      <div class="buttons">
+        <a href="{{ url_for('login') }}" class="login-btn">Login →</a>
+        <button class="demo-btn">▶ Watch Demo</button>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="card">
+        <h4>Active Applications</h4>
+        <p class="value">247</p>
+      </div>
+      <div class="card">
+        <h4>Time Saved</h4>
+        <p class="value">15</p>
+        <p class="sub">hrs/week</p>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

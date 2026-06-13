@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Results | ApplicantTrack</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+    <div class="result-container">
+        <div class="result-box">
+            <div class="header">
+                <div>
+                    <h1>Applicant Results</h1>
+                    <p class="subtitle">Detailed performance metrics and evaluation summary</p>
+                </div>
+            </div>
+
+            <div class="applicant-info">
+                <div class="name-section">
+                    <h2>{{ fullname }}</h2>
+                    {% if final_score >= 50 %}
+                    <div class="selected-badge">
+                        <span class="checkmark">✓</span>
+                        <span>Selected</span>
+                    </div>
+                    {% else %}
+                    <div class="rejected-badge">
+                        <span class="crossmark">✗</span>
+                        <span>Rejected</span>
+                    </div>
+                    {% endif %}
+                </div>
+                <div class="experience-section">
+                    <span class="icon">💼</span>
+                    <span>{{ experience }}</span>
+                </div>
+                <div class="university-section">
+                    <span class="icon">🎓</span>
+                    <div>
+                        <label>University</label>
+                        <p>{{ university }}</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scores-section">
+                <div class="score-card">
+                    <label>Interview Score</label>
+                    <div class="trophy-icon">🏆</div>
+                    <div class="score-value">
+                        <span class="score">{{ interview_score }}</span><span class="max">/100</span>
+                    </div>
+                </div>
+                <div class="score-card">
+                    <label>Test Score</label>
+                    <div class="trophy-icon">🏆</div>
+                    <div class="score-value">
+                        <span class="score">{{ test_score }}</span><span class="max">/100</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="overall-section">
+                <label>Overall Performance</label>
+                <div class="overall-score">{{ final_score }}%</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+

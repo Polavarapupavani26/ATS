@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: #0a0a0a;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.result-container {
+    width: 100%;
+    max-width: 900px;
+}
+
+.result-box {
+    background: #1a1a1a;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #a0a0a0;
+    font-size: 14px;
+}
+
+.applicant-info {
+    background: #151515;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.name-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.name-section h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.selected-badge {
+    background: #8b5cf6;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.rejected-badge {
+    background: #ef4444;
+    color: #ffffff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.checkmark {
+    font-size: 14px;
+}
+
+.crossmark {
+    font-size: 14px;
+}
+
+.experience-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.experience-section .icon {
+    font-size: 20px;
+}
+
+.university-section {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.university-section .icon {
+    font-size: 20px;
+    color: #8b5cf6;
+    margin-top: 2px;
+}
+
+.university-section label {
+    display: block;
+    color: #a0a0a0;
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.university-section p {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.scores-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.score-card {
+    background: #151515;
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+}
+
+.score-card label {
+    display: block;
+    color: #a0a0a0;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.trophy-icon {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 24px;
+    color: #8b5cf6;
+}
+
+.score-value {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.score-value .score {
+    font-size: 36px;
+    font-weight: 700;
+    color: #8b5cf6;
+}
+
+.score-value .max {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.overall-section {
+    background: #151515;
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+}
+
+.overall-section label {
+    display: block;
+    color: #a0a0a0;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.overall-score {
+    font-size: 64px;
+    font-weight: 700;
+    color: #8b5cf6;
+}
+
+@media (max-width: 768px) {
+    .result-box {
+        padding: 24px;
+    }
+
+    .scores-section {
+        grid-template-columns: 1fr;
+    }
+
+    .name-section {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .overall-score {
+        font-size: 48px;
+    }
+}
+
